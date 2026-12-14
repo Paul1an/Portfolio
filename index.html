@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Paul Ian S. Docot — Portfolio</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Background effects -->
+  <div id="prog"></div>
+  <div class="blobs">
+    <i></i>
+    <i></i>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="wrap">
+      <div class="links" id="links">
+        <a href="#about">About</a>
+        <a href="#vision">Vision</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#seminars">Seminars</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="ib" id="theme" title="Toggle light/dark" aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+
+  <!-- All sections are rendered from portfolioData in script.js -->
+  <main class="wrap" id="app"></main>
+
+  <footer>Made with care · <span id="yr"></span></footer>
+
+  <!-- Full-size image viewer -->
+  <div id="lb"><img alt=""></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
